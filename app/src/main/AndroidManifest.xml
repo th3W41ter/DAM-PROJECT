@@ -15,13 +15,25 @@
             android:theme="@style/Theme.PROYECTODAM">
 
         <activity
-                android:name=".LoginAdminActivity"
+                android:name=".LoginUsuarioActivity"
                 android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+                android:name=".RegistroUsuarioActivity"
+                android:exported="false" />
+
+        <activity
+                android:name=".InicioActivity"
+                android:exported="false" />
+
+        <activity
+                android:name=".LoginAdminActivity"
+                android:exported="false" />
 
         <activity
                 android:name=".AdminUsuariosActivity"
